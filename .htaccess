@@ -1,0 +1,4 @@
+ErrorDocument 404 /404.html
+
+# Gammal sida som inte längre finns, skickas vidare
+Redirect 301 /kolloidalt-silver-magsjuka/ /vad-ar-kolloidalt-silver-bra-for/
