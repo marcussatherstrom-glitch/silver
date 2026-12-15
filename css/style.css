@@ -28,6 +28,9 @@ nav.main a:hover,nav.main a[aria-current]{border-bottom-color:var(--accent)}
 .lead{font-size:19px;color:var(--muted)}
 .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:600;margin:4px 8px 4px 0}
 .btn:hover{background:var(--accent-d);color:#fff}
+.btn-nav{padding:6px 14px;margin:0;font-size:14.5px;border-radius:999px;border-bottom:0 !important;color:#fff !important}
+nav.main a.btn-nav{border-bottom:0;color:#fff;padding:7px 16px;white-space:nowrap}
+@media(max-width:640px){header.site .wrap{gap:8px}nav.main{width:100%}nav.main a.btn-nav{flex:1 0 100%;text-align:center;padding:10px 14px;margin-top:6px;font-size:16px}}
 .btn-outline{background:transparent;color:var(--accent);border:2px solid var(--accent);padding:10px 20px}
 .btn-outline:hover{background:var(--accent);color:#fff}
 .section{padding-top:clamp(28px,5vw,52px);padding-bottom:clamp(28px,5vw,52px)}
