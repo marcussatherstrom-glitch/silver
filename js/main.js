@@ -1,1 +1,1 @@
-(function(){var l=document.querySelectorAll('a.mail[data-u][data-d]');for(var i=0;i<l.length;i++){var a=l[i],m=a.getAttribute('data-u')+'@'+a.getAttribute('data-d');a.href='mailto:'+m;}})();
+/* inget script behövs */
